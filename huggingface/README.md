@@ -12,4 +12,4 @@ Adopted for image generation via ZeroGPU spaces.
 - https://huggingface.co/docs
 - https://github.com/huggingface
 
-署名模型：布丁（Muse Spark 1.3）定稿，2026-12-17。授權欄：HF ToS。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: HF ToS。
