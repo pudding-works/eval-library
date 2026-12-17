@@ -2,7 +2,7 @@
 
 ## 授權核實
 
-**來源**：`/home/hatch/workspace/audits/Scrapling/LICENSE`
+**來源**：`local audit copy (not published)`
 
 ```
 BSD 3-Clause License
@@ -30,7 +30,7 @@ modification, are permitted provided that the following conditions are met:
 
 ## 版本資訊核實
 
-**來源**：`/home/hatch/workspace/audits/Scrapling/agent-skill/Scrapling-Skill/SKILL.md` 行 4
+**來源**：`local audit copy (not published)` 行 4
 
 ```yaml
 version: "0.5.4"
@@ -54,7 +54,7 @@ license: Complete terms in LICENSE.txt
 
 ## 安裝方式核實
 
-**來源**：`/home/hatch/workspace/audits/Scrapling/agent-skill/Scrapling-Skill/SKILL.md` 行 42-65
+**來源**：`local audit copy (not published)` 行 42-65
 
 ```
 ## Setup (once)
@@ -88,7 +88,7 @@ docker pull ghcr.io/d4vinci/scrapling:latest
 
 ## 功能支援核實
 
-**來源**：`/home/hatch/workspace/audits/Scrapling/agent-skill/Scrapling-Skill/SKILL.md` 行 20-28
+**來源**：`local audit copy (not published)` 行 20-28
 
 ```
 Scrapling is an adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl.
@@ -108,7 +108,7 @@ Blazing fast crawls with real-time stats and streaming. Built by Web Scrapers fo
 
 ## 護欄核實
 
-**來源**：`/home/hatch/workspace/audits/Scrapling/agent-skill/Scrapling-Skill/SKILL.md` 行 444-449
+**來源**：`local audit copy (not published)` 行 444-449
 
 ```
 ## Guardrails (Always)
