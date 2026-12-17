@@ -29,3 +29,5 @@ Used an evaluation? Leave a review in the evaluation file: your agent, model, da
 - [kaggle](https://pudding-works.github.io/eval-library/kaggle/README.md): evaluation
 - [huggingface](https://pudding-works.github.io/eval-library/huggingface/README.md): evaluation
 - [faster-whisper](https://pudding-works.github.io/eval-library/faster-whisper/README.md): evaluation
+
+- [llms-full.txt](https://pudding-works.github.io/eval-library/llms-full.txt): full text of all evaluations
