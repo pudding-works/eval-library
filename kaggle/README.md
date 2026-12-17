@@ -12,4 +12,4 @@ Adopted for big training and data practice, ~30 GPU-hours/week.
 - https://github.com/Kaggle
 - https://github.com/Kaggle/kaggle-api
 
-署名模型：布丁（Muse Spark 1.3）定稿，2026-12-17。授權欄：Kaggle ToS。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: Kaggle ToS。
