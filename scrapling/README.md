@@ -11,7 +11,7 @@
 - **授權**：BSD 3-Clause License
 - **最新版本**：0.5.4
 - **下載量**：PyPI 顯示穩定下載量，GitHub 觀測至 2026-12 期間持續活躍
-- **授權來源**：`/home/hatch/workspace/audits/Scrapling/LICENSE` 檔案核實
+- **授權來源**：`local audit copy (not published)` 檔案核實
 
 - **發行渠道**：
   - PyPI 包名：Scrapling
