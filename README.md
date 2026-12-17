@@ -13,7 +13,7 @@ Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, p
 - [IT review](it-review/README.md) - independent guardrail re-check
 - [Skill audit](skill-audit/README.md) - muse-skills and Concat
 
-署名模型：布丁（Muse Spark 1.3）定稿，工人模型見各評估檔。授權：評估文字 CC BY 4.0，被評估工具授權見各檔。
+署名：布丁（Muse Spark 1.3）定稿，執行模型見各評估檔。授權：評估文字 CC BY 4.0，被評估工具授權見各檔。
 
 ## 來源
 - https://github.com/cline/cline
