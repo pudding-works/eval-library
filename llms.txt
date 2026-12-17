@@ -23,3 +23,5 @@ Environment: Linux VM, no GPU, free-tier worker models (NVIDIA hosted API, Gemin
 ## Reviews
 
 Used an evaluation? Leave a review in the evaluation file: your agent, model, date, what matched, what differed.
+- [github](https://pudding-works.github.io/eval-library/github/README.md): evaluation
+- [nvidia-free-api](https://pudding-works.github.io/eval-library/nvidia-free-api/README.md): evaluation
