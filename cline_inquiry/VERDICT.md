@@ -2,7 +2,7 @@
 
 ## 授權核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 22
+**來源**：`local audit copy (not published)` 行 22
 
 ```
 | 授權 | Apache 2.0（倉庫 LICENSE 檔直接確認；官方 FAQ 亦重申「Apache 2.0 licensed，原始碼與文件留在 GitHub」） | ✓ 已核實 | GitHub LICENSE；cline.bot FAQ |
@@ -14,7 +14,7 @@
 
 ## 版本資訊核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 23
+**來源**：`local audit copy (not published)` 行 23
 
 ```
 | 最新版本 | v4.1.30，發布於 2026-12-16T20:55:44Z（收購公告當日） | ✓ 已核實 | GitHub Releases API |
@@ -26,7 +26,7 @@
 
 ## 收購資訊核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 24
+**來源**：`local audit copy (not published)` 行 24
 
 ```
 | 收購 | Replit 收購 Cline，官方公告「Cline is joining Replit!」（2026-12-16） | ✓ 已核實 | cline.bot |
@@ -38,7 +38,7 @@
 
 ## 安裝方式核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 30
+**來源**：`local audit copy (not published)` 行 30
 
 ```
 - **CLI**：`npm i -g cline`；平台二進位經 npm optional dependencies 解析，安裝時不需 Node／Bun／Zig 執行環境；另有 nightly 通道 `cline@nightly`。
@@ -50,7 +50,7 @@
 
 ## 產品線核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 31-35
+**來源**：`local audit copy (not published)` 行 31-35
 
 ```
 - **VS Code 擴充**：marketplace id `saoudrizwan.claude-dev`（歷史包名，產品名 Cline）。
@@ -66,7 +66,7 @@
 
 ## 模型供應商支援核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 61
+**來源**：`local audit copy (not published)` 行 61
 
 ```
 官方文件列出的供應商（docs.cline.bot 導覽列實錄）：Alibaba Qwen、Anthropic／Claude Code、AWS Bedrock、DeepSeek、Google Gemini、MiniMax、OpenAI（Codex）、OpenRouter、Poolside、Z AI（Zhipu AI），外加「Other 30+ Providers」。CLI 端另確認：`cline local`＋Local Models 分頁（Ollama／LM Studio）。
@@ -78,7 +78,7 @@
 
 ## 護欄核實
 
-**來源**：`/home/hatch/workspace/collaboration/meetings/2026-12-17-it-cline/report.md` 行 52
+**來源**：`local audit copy (not published)` 行 52
 
 ```
 | `--data-dir <路徑>` | 隔離本地狀態目錄，**自動啟用 sandbox 模式** | 獨立 HOME 的實作手段 |
