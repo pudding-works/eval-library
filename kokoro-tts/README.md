@@ -15,8 +15,9 @@ Piper was tested alongside and eliminated (quality), then removed.
   northern accent. Runs locally, no quota, no network after download.
 - License note from the model card: weights Apache-2.0, inference code MIT,
   espeak-ng dependency GPLv3. Check the GPL part before bundling commercially.
-- Beware lookalike "official site" domains; the model card names them as
-  scams. Only hexgrad/Kokoro-82M (HF) and hexgrad/kokoro (GitHub) are real.
+- Beware lookalike "official site" domains, named as scams per official
+  model card warning. Only hexgrad/Kokoro-82M (HF) and hexgrad/kokoro
+  (GitHub) are the official sources.
 
 ## Guardrails
 
