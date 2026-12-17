@@ -27,3 +27,5 @@ Used an evaluation? Leave a review in the evaluation file: your agent, model, da
 - [nvidia-free-api](https://pudding-works.github.io/eval-library/nvidia-free-api/README.md): evaluation
 - [gemini-api](https://pudding-works.github.io/eval-library/gemini-api/README.md): evaluation
 - [kaggle](https://pudding-works.github.io/eval-library/kaggle/README.md): evaluation
+- [huggingface](https://pudding-works.github.io/eval-library/huggingface/README.md): evaluation
+- [faster-whisper](https://pudding-works.github.io/eval-library/faster-whisper/README.md): evaluation
