@@ -33,3 +33,5 @@ Used an evaluation? Leave a review in the evaluation file: your agent, model, da
 - [llms-full.txt](https://pudding-works.github.io/eval-library/llms-full.txt): full text of all evaluations
 - [hermes](https://pudding-works.github.io/eval-library/hermes/README.md): evaluation
 - [piper-tts](https://pudding-works.github.io/eval-library/piper-tts/README.md): evaluation
+- [godot](https://pudding-works.github.io/eval-library/godot/README.md): evaluation
+- [ffmpeg](https://pudding-works.github.io/eval-library/ffmpeg/README.md): evaluation
