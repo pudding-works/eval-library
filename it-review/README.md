@@ -1,38 +1,38 @@
-# IT 獨立複核：Scrapling 與 last30days
+# IT Independent Review: Scrapling and last30days
 
-## 結論
-兩者皆「帶護欄可裝」。Scrapling 風險較低，補版本鎖定與逐站條款檢查即可；last30days 條件較嚴，必須先完成 hook 已關驗證與環境無 key 稽核才允許首次使用，查證不過不裝。
+## Verdict
+Both are "installable with guardrails". Scrapling carries lower risk; adding version pinning and per-site terms checks is sufficient. last30days has stricter conditions: verification that the hook is disabled and an audit confirming no keys in the environment must be completed before first use is permitted; if verification does not pass, do not install.
 
-## 證據
-- 審查依據：布丁親審摘要兩則（~/workspace/audits/audit-2026-12-17.md），未上網、未讀其他檔案
-- Scrapling：BSD-3、17MB、cookie 為抓取正常功能、無讀憑證跡象
-- last30days：MIT、76MB、SECURITY.md 完整無遙測、cookie 預設關；環境有 key 時摘要自動外送重排序
-- 全文：~/workspace/audits/it-review/verdict.md
+## Evidence
+- Review basis: two first-hand review summaries by Pudding (local audit copy (not published)); no web access and no other files read
+- Scrapling: BSD-3, 17MB, cookies are a normal scraping function, no signs of credential reading
+- last30days: MIT, 76MB, SECURITY.md is complete with no telemetry, cookies are off by default; when the environment has a key, summaries are automatically sent out and reordered
+- Full text: local audit copy (not published)
 
-## 護欄
-- Scrapling：獨立 venv、只抓公開、合理頻率、不繞登入牆、永不餵 cookie、版本鎖定、逐站查 robots.txt、依賴稽核
-- last30days：不給 cookie、不放 key、關自動安裝與 hook、只送公開題；裝後驗證 hook 真的關、環境金鑰稽核、外部 CLI 人工審鎖版本
+## Guardrails
+- Scrapling: separate venv, scrape only public content, reasonable request frequency, do not bypass login walls, never supply cookies, version pinning, check robots.txt site by site, dependency audit
+- last30days: do not provide cookies, do not place keys, disable auto-install and the hook, send only public questions; after installation, verify that the hook is truly disabled, audit the environment for keys, manually review and lock versions for the external CLI
 
-## 安裝步驟
-1. Scrapling pip 裝獨立 venv 並鎖版本入索引
-2. last30days 安裝時關自動安裝與 hook
-3. 首次執行前跑環境 key 稽核，結果留檔
+## Install
+1. Install Scrapling with pip into a separate venv and lock the version in the index
+2. Disable auto-install and the hook when installing last30days
+3. Before the first run, perform an environment key audit and retain the results
 
-## 評價欄
-| 指標 | 評分 |
+## Scores
+| Metric | Score |
 |------|------|
-| 安裝難度 | 2 |
-| 授權風險 | 2 |
-| 功能完整性 | 4 |
-| 社群活躍度 | 4 |
-| 維護頻率 | 4 |
+| Installation difficulty | 2 |
+| Licence risk | 2 |
+| Feature completeness | 4 |
+| Community activity | 4 |
+| Maintenance frequency | 4 |
 
-## 署名模型
-- 模型：千問 qwen/qwen4-35b-a3b（IT 複核）；布丁整理入庫
-- 日期：2026-12-17
+## By model
+- Model: Qianwen qwen/qwen4-35b-a3b (IT review); Pudding compiled and added to the repository
+- Date: 2026-12-17
 
-## 日期
+## Date
 2026-12-17
 
-## 來源
+## Sources
 - https://github.com
