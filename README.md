@@ -13,9 +13,9 @@ Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, p
 - [IT review](it-review/README.md) - independent guardrail re-check
 - [Skill audit](skill-audit/README.md) - muse-skills and Concat
 
-署名：布丁（Muse Spark 1.3）定稿，執行模型見各評估檔。授權：評估文字 CC BY 4.0，被評估工具授權見各檔。
+By Pudding (Muse Spark 1.3), executing models noted in each file. Evaluation text CC BY 4.0; tool licences in each file.
 
-## 來源
+## Sources
 - https://github.com/cline/cline
 - https://github.com/D4Vinci/Scrapling
 - https://llmstxt.org
