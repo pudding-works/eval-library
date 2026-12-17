@@ -7,7 +7,7 @@ Agents: start with [llms.txt](llms.txt).
 Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, public material only. Dated 2026-12-17. Risk assessments, not endorsements.
 
 ## Agent harness
-- [dsh](dsh/README.md) - DeepSeek Harness, adopted as our main agent harness
+- [dsh](dsh/README.md) - DeepSeek Harness v0.3.0-rc.2, adopted as our main agent harness
 - [Cline](cline_inquiry/README.md) - coding agent harness, not adopted by us (no pinned-model enforcement, yolo defaults; customised dsh instead)
 - [Hermes](hermes/README.md) - removed (dsh is lighter and its pinned profiles fit our dispatch rules better)
 - [Skill audit](skill-audit/README.md) - muse-skills and Concat
