@@ -22,7 +22,7 @@ Cline 是 Apache 2.0 開源 agent，產品線完整（CLI/VS Code/JetBrains/Desk
   - Desktop App：macOS/Windows（Tauri 殼+ Bun sidecar+ Next.js UI）
   - SDK：`@cline/sdk`
 
-- **授權來源**：`/home/hatch/workspace/audits/last30days-skill/README.md` 行 22-24 核實授權
+- **授權來源**：`local audit copy (not published)` 行 22-24 核實授權
 
 ---
 
