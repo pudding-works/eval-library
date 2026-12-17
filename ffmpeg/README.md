@@ -10,4 +10,4 @@ Adopted: assembly, subtitles, keyframe extraction, all CLI.
 ## Sources
 - https://github.com/FFmpeg/FFmpeg
 
-By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: LGPL/GPL。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: LGPL/GPL.
