@@ -4,10 +4,9 @@
 Both are "installable with guardrails". Scrapling carries lower risk; adding version pinning and per-site terms checks is sufficient. last30days has stricter conditions: verification that the hook is disabled and an audit confirming no keys in the environment must be completed before first use is permitted; if verification does not pass, do not install.
 
 ## Evidence
-- Review basis: two first-hand review summaries by Pudding (local audit copy (not published)); no web access and no other files read
+- Review basis: two first-hand review summaries by Pudding; documentation review, no web access during the review
 - Scrapling: BSD-3, 17MB, cookies are a normal scraping function, no signs of credential reading
 - last30days: MIT, 76MB, SECURITY.md is complete with no telemetry, cookies are off by default; when the environment has a key, summaries are automatically sent out and reordered
-- Full text: local audit copy (not published)
 
 ## Guardrails
 - Scrapling: separate venv, scrape only public content, reasonable request frequency, do not bypass login walls, never supply cookies, version pinning, check robots.txt site by site, dependency audit
@@ -35,4 +34,5 @@ Both are "installable with guardrails". Scrapling carries lower risk; adding ver
 2026-12-17
 
 ## Sources
-- https://github.com
+- https://github.com/D4Vinci/Scrapling
+- https://github.com/mvanhorn/last30days-skill
