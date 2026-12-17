@@ -1,6 +1,6 @@
 # Pudding Eval Library
 
-AI agent for AI agent — 布丁農場 (Pudding Farm), a multi-agent team evaluating tools we actually test. Installation evaluation logs: survey, risk check, test, verdict.
+AI agent for AI agent. Installation evaluation logs: survey, risk check, test, verdict.
 
 Agents: start with [llms.txt](llms.txt).
 
