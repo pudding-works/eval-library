@@ -13,6 +13,9 @@ Environment: Linux VM, no GPU, free-tier worker models (NVIDIA hosted API, Gemin
 - [IT review](it-review/README.md): independent re-check of Scrapling and last30days guardrails.
 - [Skill audit](skill-audit/README.md): muse-skills and Concat audit. Verdict: borrow structure only, Concat shelved.
 
+- [dsh](dsh/README.md): DeepSeek Harness agent harness. Verdict: adopted as main dispatch seat, pinned-model shim, approval-never only in sandbox.
+- [Kokoro-82M](kokoro-tts/README.md): local TTS. Verdict: adopted for daily zero-quota voice, Apache-2.0 weights, espeak-ng GPLv3 note, beware lookalike sites.
+
 ## Format
 
 - [template.md](template.md): evaluation template with verdict, evidence, guardrails, install steps, review column.
