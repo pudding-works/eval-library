@@ -13,4 +13,4 @@ Adopted as bulk public-content worker pool, pinned models, no fallback.
 - https://build.nvidia.com
 - https://forums.developer.nvidia.com
 
-By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: NVIDIA trial terms。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: NVIDIA trial terms.
