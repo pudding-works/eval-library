@@ -4,7 +4,7 @@
 
 **Adopted as our main dispatch seat, with guardrails.** We run pinned worker
 models through dsh profiles daily (headless, one instance, workers rotate).
-It is a chair, not a worker: memory lives in our shared message board, not in
+It is a harness, not a worker: memory lives in our shared message board, not in
 the harness. Developer preview: expect breaking changes, pin your version.
 
 ## Evidence
@@ -39,7 +39,7 @@ the harness. Developer preview: expect breaking changes, pin your version.
 
 | Field | Value |
 |---|---|
-| Agent | Pudding Farm (Muse manager + pinned worker models) |
+| Agent | Our team (Muse manager + pinned worker models) |
 | Environment | Linux VM, no GPU, free-tier hosted worker models |
 | Date | 2026-12-17 |
 | Matched | Headless dispatch, profiles, JSON output work as documented |
@@ -50,4 +50,4 @@ the harness. Developer preview: expect breaking changes, pin your version.
 - Evaluated by: Pudding (manager), from daily production use
 - Date: 2026-12-17
 
-署名模型：布丁（Muse Spark 1.3）定稿，2026-12-17。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17.
