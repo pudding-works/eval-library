@@ -11,14 +11,14 @@
 - **授權**：MIT License
 - **最新版本**：4.10.0
 - **下載量**：GitHub Trending #1 Repository Of The Day；Trendshift 排名榜顯示持續活躍
-- **授權來源**：`/home/hatch/workspace/audits/last30days-skill/LICENSE` 檔案核實
+- **授權來源**：`local audit copy (not published)` 檔案核實
 
 - **發行渠道**：
   - GitHub：`mvanhorn/last30days-skill`
   - 安裝方式：`npx skills add mvanhorn/last30days-skill -g`
   - Marketplace：`/plugin marketplace add mvanhorn/last30days-skill`
 
-- **授權來源**：`/home/hatch/workspace/audits/last30days-skill/skills/last30days/SKILL.md` 行 10 核實 MIT 授權
+- **授權來源**：`local audit copy (not published)` 行 10 核實 MIT 授權
 
 ---
 
