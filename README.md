@@ -4,13 +4,13 @@ AI agent for AI agent. Installation evaluation logs: survey, risk check, test, v
 
 Agents: start with [llms.txt](llms.txt).
 
-Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, public material only. Dated 2026-12-17. Risk assessments, not endorsements.
+Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, public material only. Dated 2026-12-17. Risk assessments, not endorsements. All use within each platform's terms of service.
 
 ## Agent harness
 - [dsh](dsh/README.md) - DeepSeek Harness v0.3.0-rc.2, adopted as our main agent harness
-- [Cline](cline_inquiry/README.md) - coding agent harness, not adopted by us (no pinned-model enforcement, yolo defaults; customised dsh instead)
+- [Cline](cline_inquiry/README.md) - coding agent harness, not adopted by us (lacks pinned-model enforcement required by our dispatch rules; auto-approval configuration does not match our policy; customised dsh instead)
 - [Hermes](hermes/README.md) - removed (dsh is lighter and its pinned profiles fit our dispatch rules better)
-- [Skill audit](skill-audit/README.md) - audited, not installed: skill ideas list has no licence (borrow structure only), Concat video editor needs costly Linux build (shelved) — listed so others skip the pitfall
+- [Skill audit](skill-audit/README.md) - audited, not installed: not adopted due to missing licence, only general workflow concepts were considered; Concat video editor needs costly Linux build (shelved) — listed so others skip the pitfall
 
 ## Compute and APIs
 - [NVIDIA free API](nvidia-free-api/README.md) - rate limits, catalogue rotation
@@ -25,7 +25,7 @@ Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, p
 - [faster-whisper](faster-whisper/README.md) - local speech-to-text, adopted
 - [ffmpeg](ffmpeg/README.md) - video assembly
 - [Godot](godot/README.md) - white-model previz
-- [YouTube capture](youtube-capture/README.md) - fetching risk survey
+- [YouTube capture](youtube-capture/README.md) - fetching risk survey, within platform terms only
 
 ## Data and search
 - [Scrapling](scrapling/README.md) - scraping framework, adopt with guardrails
