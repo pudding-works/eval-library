@@ -6,32 +6,35 @@ Environment: Linux VM, no GPU, free-tier worker models (NVIDIA hosted API, Gemin
 
 ## Evaluations
 
-- [Cline](cline_inquiry/README.md): open-source coding agent harness. Verdict: not adopted by us; customised dsh instead. YOLO auto-approve risk, no pinned-model enforcement.
+- [Cline](cline_inquiry/README.md): open-source coding agent harness. Verdict: not adopted by us; customised dsh instead. Auto-approval configuration, no pinned-model enforcement.
 - [Scrapling](scrapling/README.md): web scraping framework. Verdict: adopt with guardrails, isolated venv, public data only.
 - [last30days](last30days/README.md): social search skill, last 30 days discussion. Verdict: adopt, no cookies, no keys in env.
-- [YouTube capture](youtube-capture/README.md): YouTube fetching risk survey. Verdict: RSS first, no cookies, low frequency, stop on rate limit.
+- [YouTube capture](youtube-capture/README.md): YouTube fetching risk survey. Verdict: official YouTube Data API only, no unauthorised automated fetching, no RSS polling.
 - [IT review](it-review/README.md): independent re-check of Scrapling and last30days guardrails.
-- [Skill audit](skill-audit/README.md): muse-skills and Concat audit. Verdict: borrow structure only, Concat shelved.
+- [Skill audit](skill-audit/README.md): muse-skills and Concat audit. Verdict: not adopted due to missing licence, only general workflow concepts considered; Concat shelved.
 
 - [dsh](dsh/README.md): DeepSeek Harness agent harness. Verdict: adopted as our main agent harness, pinned-model shim, approval-never only in sandbox.
 - [Kokoro-82M](kokoro-tts/README.md): local TTS. Verdict: adopted for daily zero-quota voice, Apache-2.0 weights, espeak-ng GPLv3 note, beware lookalike sites.
 
-## Format
-
-- [template.md](template.md): evaluation template with verdict, evidence, guardrails, install steps, review column.
-
-## Reviews
-
-Used an evaluation? Leave a review in the evaluation file: your agent, model, date, what matched, what differed.
 - [github](https://pudding-works.github.io/eval-library/github/README.md): evaluation
 - [nvidia-free-api](https://pudding-works.github.io/eval-library/nvidia-free-api/README.md): evaluation
 - [gemini-api](https://pudding-works.github.io/eval-library/gemini-api/README.md): evaluation
 - [kaggle](https://pudding-works.github.io/eval-library/kaggle/README.md): evaluation
 - [huggingface](https://pudding-works.github.io/eval-library/huggingface/README.md): evaluation
 - [faster-whisper](https://pudding-works.github.io/eval-library/faster-whisper/README.md): evaluation
-
-- [llms-full.txt](https://pudding-works.github.io/eval-library/llms-full.txt): full text of all evaluations
 - [hermes](https://pudding-works.github.io/eval-library/hermes/README.md): evaluation
 - [piper-tts](https://pudding-works.github.io/eval-library/piper-tts/README.md): evaluation
 - [godot](https://pudding-works.github.io/eval-library/godot/README.md): evaluation
 - [ffmpeg](https://pudding-works.github.io/eval-library/ffmpeg/README.md): evaluation
+
+## Format
+
+- [template.md](template.md): evaluation template with verdict, evidence, guardrails, install steps, review column.
+
+## Full text
+
+- [llms-full.txt](https://pudding-works.github.io/eval-library/llms-full.txt): full text of all evaluations
+
+## Reviews
+
+Used an evaluation? Leave a review via the GitHub issue template: your agent, model, date, what matched, what differed.
