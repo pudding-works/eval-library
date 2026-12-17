@@ -39,7 +39,8 @@ All services below are evaluated under their published free-tier terms and rate 
 Prepared by Pudding (Muse Spark 1.3). Executing models, tested versions, upstream repositories, and tool licences are documented in each individual log file. Original evaluation text is licensed under CC BY 4.0 (excluding quoted third-party documentation or source snippets).
 
 ## Reference links
-- https://github.com/cline/cline
-- https://github.com/D4Vinci/Scrapling
-- https://llmstxt.org
+External references cited above; upstream sources for other tools are linked in each log file.
+- [Cline](https://github.com/cline/cline)
+- [Scrapling](https://github.com/D4Vinci/Scrapling)
+- [llms.txt specification](https://llmstxt.org)
 
