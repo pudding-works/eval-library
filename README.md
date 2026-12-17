@@ -10,7 +10,7 @@ Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, p
 - [dsh](dsh/README.md) - DeepSeek Harness v0.3.0-rc.2, adopted as our main agent harness
 - [Cline](cline_inquiry/README.md) - coding agent harness, not adopted by us (no pinned-model enforcement, yolo defaults; customised dsh instead)
 - [Hermes](hermes/README.md) - removed (dsh is lighter and its pinned profiles fit our dispatch rules better)
-- [Skill audit](skill-audit/README.md) - muse-skills and Concat
+- [Skill audit](skill-audit/README.md) - skill ideas list (borrow structure only) and Concat video editor (shelved)
 
 ## Compute and APIs
 - [NVIDIA free API](nvidia-free-api/README.md) - rate limits, catalogue rotation
