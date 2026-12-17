@@ -2,9 +2,9 @@
 
 ## Verdict
 
-**Defer → conditional sandbox testing.** Do not immediately replace any existing harness; recommend listing Cline as the "second substitute candidate", while Freehand remains the first substitute. The conditions for overturning this verdict are in Section 4.
+**Not adopted by us.** Customised dsh is used instead; Cline may be re-evaluated if pinned-model enforcement becomes available.
 
-Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Code/JetBrains/Desktop/SDK); its CLI headless mode (NDJSON, hard timeout, retry limit, isolated data-dir) fits the our dispatch model; it natively supports OpenAI-compatible endpoints and could theoretically connect to the NVIDIA free pool; **however, one-shot mode does not request approval by default (auto-approval configuration), subagents have approval-bypass paths, there is no native model-pinning enforcement mechanism, and hosted services are being reduced following the Replit acquisition**—it must first pass controlled sandbox comparison testing before it can be considered for adoption.
+Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Code/JetBrains/Desktop/SDK); its CLI headless mode (NDJSON, hard timeout, retry limit, isolated data-dir) fits our dispatch model; it natively supports OpenAI-compatible endpoints and could theoretically connect to the NVIDIA free pool; **however, one-shot mode does not request approval by default (auto-approval configuration), and while a model can be specified, there is no native enforcement that prevents switching away from the specified model**. Replit announced its acquisition of Cline on 2026-12-16 and stated Cline will remain open source under Apache 2.0 (official announcement: https://replit.com/news/replit-acquires-cline).
 
 ---
 
@@ -13,7 +13,7 @@ Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Co
 - **Licence**: Apache 2.0
 - **Latest version**: v4.1.30, released on 2026-12-16T20:55:44Z (the day of the acquisition announcement)
 - **Downloads**: 15 million downloads (officially described as "millions of developers")
-- **Licence Sources**: GitHub LICENSE file
+- **Licence source**: https://github.com/cline/cline/blob/main/LICENSE
 
 - **Product line**:
   - CLI: `npm i -g cline`
@@ -22,7 +22,6 @@ Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Co
   - Desktop App: macOS/Windows (Tauri shell + Bun sidecar + Next.js UI)
   - SDK: `@cline/sdk`
 
-- **Licence Sources**: `local audit copy (not published)` lines 22-24 verified the licence
 
 ---
 
@@ -31,7 +30,7 @@ Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Co
 - **Licence guardrails**: Apache 2.0 permits commercial use, modification, and distribution; however, the copyright notice and licence terms must be retained
 - **Installation security**: Installation comes from the official npm page (`https://cline.bot/cli`); the package source must be verified
 - **Execution privacy**: Data is stored in the local `data-dir`, which can be set to an isolated directory; `.clinerules` rule files are supported to restrict behaviour
-- **Model control**: The CLI supports `-P`/`-m`/`-k` to specify the provider/model/API key; OpenAI-compatible endpoints are supported, allowing models to be pinned
+- **Model control**: The CLI supports `-P`/`-m`/`-k` to specify the provider/model; OpenAI-compatible endpoints are supported. A model can be specified, but there is no native enforcement preventing a switch away from it, which does not meet our pinned-model dispatch policy
 
 ---
 
@@ -41,7 +40,7 @@ Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Co
 2. Install the CLI globally: `npm i -g cline` or `brew install cline`
 3. Verify the installation: `cline --version`
 4. Configure the model provider: `cline auth` interactive configuration
-5. Pin the model (if needed): `cline auth --provider openai-native --modelid <model> --baseurl <endpoint>`
+5. Specify the model (if needed): `cline auth --provider openai-native --modelid <model> --baseurl <endpoint>`
 
 ---
 
@@ -67,3 +66,7 @@ Cline is an Apache 2.0 open-source agent with a complete product line (CLI/VS Co
 ## Date
 
 2026-12-17
+
+## Sources
+- https://github.com/cline/cline
+- https://replit.com/news/replit-acquires-cline
