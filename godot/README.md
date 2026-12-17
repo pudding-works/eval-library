@@ -10,4 +10,4 @@ Adopted for white-model previz of short-drama scenes.
 ## Sources
 - https://github.com/godotengine/godot
 
-By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: MIT。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: MIT.
