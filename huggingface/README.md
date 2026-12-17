@@ -12,4 +12,4 @@ Adopted for image generation via ZeroGPU spaces.
 - https://huggingface.co/docs
 - https://github.com/huggingface
 
-By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: HF ToS。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: HF ToS.
