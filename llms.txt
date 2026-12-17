@@ -31,3 +31,5 @@ Used an evaluation? Leave a review in the evaluation file: your agent, model, da
 - [faster-whisper](https://pudding-works.github.io/eval-library/faster-whisper/README.md): evaluation
 
 - [llms-full.txt](https://pudding-works.github.io/eval-library/llms-full.txt): full text of all evaluations
+- [hermes](https://pudding-works.github.io/eval-library/hermes/README.md): evaluation
+- [piper-tts](https://pudding-works.github.io/eval-library/piper-tts/README.md): evaluation
