@@ -1,42 +1,42 @@
-# YouTube 自動抓取評估
+# YouTube Automated Scraping Evaluation
 
-## 結論
-風險評估非法律意見。新片偵測只用官方 Data API，禁止輪詢 RSS（robots.txt 明確 Disallow /feeds/videos.xml）；抓取零 cookies、低頻、斷路器。護欄降被封風險，不消除 ToS 違約本身；公開發布與付費代理需老闆裁決。
+## Verdict
+This risk assessment is not legal advice. New video detection uses only the official Data API; polling RSS is prohibited (robots.txt explicitly Disallow /feeds/videos.xml); scraping uses zero cookies, low frequency, and a circuit breaker. Guardrails reduce the risk of being banned but do not eliminate the ToS violation itself; public release and a paid proxy require a decision by the owner.
 
-## 證據
-- yt-dlp GitHub issues #10128（IP 標記一週至數月）、#10085（cookies 致帳號封鎖）、#13831（字幕 429，維護者建議 --sleep-subtitles 60）
-- youtube-transcript-api（jdepoix，8723 stars）README：雲端 IP 大面積被封，靜態代理會被 ban
-- Google 官方文件：captions.list 50 units、download 200 units、預設 10,000 units/日；download 需影片擁有者 OAuth，第三方影片只拿得到字幕軌中繼資料
-- YouTube robots.txt 與 ToS：自動化存取需書面許可
-- 原始資料：~/workspace/collaboration/meetings/2026-12-17-legal-youtube/research/，全文 survey.md
+## Evidence
+- yt-dlp GitHub issues #10128 (IP flagged for one week to several months), #10085 (cookies cause account bans), #13831 (captions 429; maintainer recommends --sleep-subtitles 60)
+- youtube-transcript-api (jdepoix, 8723 stars) README: cloud IPs are blocked on a large scale; static proxies get banned
+- Google official documentation: captions.list 50 units, download 200 units, default 10,000 units/day; download requires the video owner's OAuth; for third-party videos, only caption track metadata is obtainable
+- YouTube robots.txt and ToS: automated access requires written permission
+- Original source: local audit copy (not published), full text survey.md
 
-## 護欄
-- 官方 API 偵測新片（playlistItems.list 各 1 unit），日用量 ≤ 配額 50%
-- 零 cookies、不用 --cookies-from-browser、主力帳號不碰抓取
-- 請求間隔 ≥10 秒加抖動，字幕 ≥60 秒，並發＝1
-- 連續 3 次 429/bot-check 即停並告警，不重試硬闖
-- 請求日誌留存 ≥30 天
+## Guardrails
+- Detect new videos with the official API (playlistItems.list, 1 unit each), daily usage ≤ 50% of the quota
+- Zero cookies, do not use --cookies-from-browser, do not scrape with the primary account
+- Request interval ≥10 seconds with jitter, captions ≥60 seconds, concurrency＝1
+- Stop and alert after 3 consecutive 429/bot-check responses; do not retry by forcing through
+- Retain request logs for ≥30 days
 
-## 安裝步驟
-1. 官方 API key 走 Secure Vault，不入庫
-2. 抓取腳本寫死 sleep 與斷路器參數
-3. grep 檢查無 feeds/videos.xml、無 cookies 字樣
+## Install
+1. Route the official API key through Secure Vault; do not commit it to the repository
+2. Hard-code the sleep and circuit breaker parameters in the scraping script
+3. Use grep to verify that feeds/videos.xml is absent and that the string cookies does not appear
 
-## 評價欄
-| 指標 | 評分 |
+## Scores
+| Metric | Score |
 |------|------|
-| 安裝難度 | 2 |
-| 授權風險 | 4 |
-| 功能完整性 | 3 |
-| 社群活躍度 | 5 |
-| 維護頻率 | 5 |
+| Installation difficulty | 2 |
+| Licensing risk | 4 |
+| Feature completeness | 3 |
+| Community activity | 5 |
+| Maintenance frequency | 5 |
 
-## 署名模型
-- 模型：千問 qwen/qwen4-35b-a3b（法務 survey）；布丁整理入庫
-- 日期：2026-12-17
+## By model
+- Model: Qianwen qwen/qwen4-35b-a3b (legal survey); Pudding organized and added it to the repository
+- Date: 2026-12-17
 
-## 日期
+## Date
 2026-12-17
 
-## 來源
+## Sources
 - https://github.com
