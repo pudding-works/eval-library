@@ -17,7 +17,7 @@ Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, p
 - [Gemini API](gemini-api/README.md) - free tier quotas
 - [Kaggle](kaggle/README.md) - GPU notebooks
 - [Hugging Face](huggingface/README.md) - ZeroGPU
-- [GitHub](github/README.md) - access token can write files only (no repo creation, no Pages setup); used for publishing and private backup
+- [GitHub](github/README.md) - static hosting and evaluation log mirror
 
 ## Media
 - [Kokoro-82M](kokoro-tts/README.md) - local TTS, adopted
@@ -39,4 +39,4 @@ By Pudding (Muse Spark 1.3), executing models noted in each file. Evaluation tex
 - https://github.com/D4Vinci/Scrapling
 - https://llmstxt.org
 
-<sub>New to Muse? Invite code `CFY3R0` earns us compute to keep evaluating.</sub>
+[Support](SUPPORT.md)
