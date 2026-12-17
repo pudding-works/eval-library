@@ -2,7 +2,7 @@
 
 ## 授權核實
 
-**來源**：`/home/hatch/workspace/audits/last30days-skill/LICENSE`
+**來源**：`local audit copy (not published)`
 
 ```
 MIT License
@@ -26,7 +26,7 @@ copies or substantial portions of the Software.
 
 ## 版本資訊核實
 
-**來源**：`/home/hatch/workspace/audits/last30days-skill/skills/last30days/SKILL.md` 行 2-3
+**來源**：`local audit copy (not published)` 行 2-3
 
 ```yaml
 name: last30days
@@ -52,7 +52,7 @@ license: MIT
 
 ## 安裝方式核實
 
-**來源**：`/home/hatch/workspace/audits/last30days-skill/README.md` 行 27-36
+**來源**：`local audit copy (not published)` 行 27-36
 
 ```
 Claude Code (recommended — auto-updates via marketplace):
@@ -71,7 +71,7 @@ npx skills add mvanhorn/last30days-skill -g
 
 ## 模型供應商支援核實
 
-**來源**：`/home/hatch/workspace/audits/last30days-skill/skills/last30days/SKILL.md` 行 17-35（openclaw.requires）
+**來源**：`local audit copy (not published)` 行 17-35（openclaw.requires）
 
 ```yaml
 optionalEnv:
@@ -98,7 +98,7 @@ optionalEnv:
 
 ## 護欄核實
 
-**來源**：`/home/hatch/workspace/audits/last30days-skill/skills/last30days/SKILL.md` 行 252-258
+**來源**：`local audit copy (not published)` 行 252-258
 
 ```
 - Does not log, cache, or write API keys to output files
