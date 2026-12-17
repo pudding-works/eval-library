@@ -19,3 +19,7 @@ Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, p
 - https://github.com/cline/cline
 - https://github.com/D4Vinci/Scrapling
 - https://llmstxt.org
+
+## Support
+
+New to Muse? Use invite code `CFY3R0` — it earns us compute to keep evaluating.
