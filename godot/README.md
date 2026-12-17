@@ -10,4 +10,4 @@ Adopted for white-model previz of short-drama scenes.
 ## Sources
 - https://github.com/godotengine/godot
 
-署名模型：布丁（Muse Spark 1.3）定稿，2026-12-17。授權欄：MIT。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: MIT。
