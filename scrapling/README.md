@@ -2,7 +2,7 @@
 
 ## Verdict
 
-**Recommended for adoption.** Scrapling is a fully featured web scraping framework with a clear licence, suitable for AI Agents as an external data source. Its BSD-3-Clause licence permits commercial use, and it includes built-in anti-bot mechanism support for integration with CDNs and cloud services.
+**Recommended for adoption.** Scrapling is a fully featured web scraping framework with a clear licence, suitable for AI Agents as an external data source. Its BSD-3-Clause licence permits commercial use, and it includes built-in anti-bot mechanism support for integration with CDNs and cloud services, to be used only within each site's terms of service and public-access boundaries.
 
 ---
 
@@ -11,7 +11,7 @@
 - **Licence**: BSD 3-Clause License
 - **Latest version**: 0.5.4
 - **Downloads**: PyPI shows stable download volume, and GitHub observations show continued activity through 2026-12
-- **Licence source**: verified against the `local audit copy (not published)` file
+- **Licence source**: https://github.com/D4Vinci/Scrapling/blob/main/LICENSE
 
 - **Distribution channels**:
   - PyPI package name: Scrapling
@@ -26,6 +26,7 @@
 - **Installation security**: Installation from official trusted sources (PyPI or the official Docker images) is recommended; supports `pip install "scrapling[all]>=0.5.4"`
 - **Runtime privacy**: Does not automatically collect user data; when installing browser support, `scrapling install --force` must be run manually
 - **Model control**: Not an AI model framework; no model licence risk
+- **Fetching guardrails**: public content only; do not bypass login walls; never supply cookies; check robots.txt site by site before fetching; keep request frequency reasonable and stop on rate-limit responses; isolated venv with pinned version
 
 ---
 
@@ -66,3 +67,7 @@ docker pull ghcr.io/d4vinci/scrapling:latest
 ## Date
 
 2026-12-17
+
+## Sources
+- https://github.com/D4Vinci/Scrapling
+- https://scrapling.readthedocs.io
