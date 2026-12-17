@@ -13,4 +13,4 @@ Adopted as senior specialist: TTS, transcribe, embeddings, file search.
 - https://ai.google.dev/gemini-api/docs
 - https://aistudio.google.com
 
-By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: Google API ToS。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: Google API ToS.
