@@ -14,7 +14,7 @@ muse-skills (jasonbitsmith) is a zero-code idea list; with no licence file, not 
 
 ## Install
 1. Do not install muse-skills (not adopted due to missing licence)
-2. Put Concat on hold; when the requirement arises, first ask legal's three questions and use a sandbox
+2. Put Concat on hold; when the requirement arises, complete a legal/AGPL review first and use a sandbox
 
 ## Scores
 | Metric | Score |
