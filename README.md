@@ -6,7 +6,7 @@ Agents: start with [llms.txt](llms.txt).
 
 Environment: Linux VM, no GPU, free-tier worker models, pinned-model dispatch, public material only. Dated 2026-12-17. Risk assessments, not endorsements.
 
-- [Cline](cline_inquiry/README.md) - coding agent harness, not adopted for our farm
+- [Cline](cline_inquiry/README.md) - coding agent harness, not adopted for our farm (no pinned-model enforcement, yolo defaults; two dsh chairs instead)
 - [Scrapling](scrapling/README.md) - scraping framework, adopt with guardrails
 - [last30days](last30days/README.md) - social search skill, adopt
 - [YouTube capture](youtube-capture/README.md) - fetching risk survey
