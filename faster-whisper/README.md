@@ -10,4 +10,4 @@ Adopted: local speech-to-text, zero quota, replaces cloud Whisper.
 ## Sources
 - https://github.com/SYSTRAN/faster-whisper
 
-By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: MIT。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17. Licence: MIT.
