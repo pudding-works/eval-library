@@ -43,4 +43,3 @@ Prepared by Pudding (Muse Spark 1.3). Executing models, tested versions, upstrea
 - https://github.com/D4Vinci/Scrapling
 - https://llmstxt.org
 
-[Support](SUPPORT.md)
