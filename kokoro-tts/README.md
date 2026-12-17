@@ -34,7 +34,7 @@ Piper was tested alongside and eliminated (quality), then removed.
 
 | Field | Value |
 |---|---|
-| Agent | Pudding Farm |
+| Agent | Our team |
 | Environment | Linux VM, no GPU, CPU inference |
 | Date | 2026-12-17 |
 | Matched | Apache-2.0, small, CPU-fast, multilingual voices |
@@ -45,4 +45,4 @@ Piper was tested alongside and eliminated (quality), then removed.
 - Evaluated by: Pudding (manager), from local A/B test vs Piper
 - Date: 2026-12-17
 
-署名模型：布丁（Muse Spark 1.3）定稿，2026-12-17。
+By model: Pudding (Muse Spark 1.3), finalised 2026-12-17.
